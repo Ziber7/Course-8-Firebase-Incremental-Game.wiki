@@ -19,6 +19,37 @@ Game Incremental ini mengimplementasikan fitur-fitur berikut :
 * Fitur achievement
 * Fitur penyimpanan local dan cloud
 
+## 2 Technical Overview
+
+### 2.1 Target System Requirements
+Platform/OS: Android 4.1 API level 16
+
+RAM: 512MB
+
+### 2.2 Tools Used
+| Users        | Tool           | Use  |
+| ------------- |:-------------:| -----:|
+| Prog      | Unity | ver 2018.3.3f1 |
+| Prog      | Java SDK      |   ver 1.8.0_152 |
+| Prog      | Firebase      |   ver 8.3 |
+
+### 2.3 Engines & Middleware
+Game ini dibuat dengan UNITY3D versi 2018.3.3f1, dengam menggunakan firebase sebagai cloud storage.
+
+### 2.4 File Format
+| File Type        | Extension           | Description  |
+| ------------- |:-------------:| -----:|
+| Assets      | .png | Image used in game |
+| Code Script    | .cs      | C# Script |
+
+
+### 2.5 Technical Code
+| Platform:      | Android Mobile      |
+| ------------- |:-------------:|
+| Programming Language:       | C#|
+
+
+
 
 
 
