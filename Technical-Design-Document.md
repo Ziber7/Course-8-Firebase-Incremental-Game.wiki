@@ -103,6 +103,7 @@ Implementasi yang dipilih adalah penyimpanan secara cloud dengan firebase. Penyi
 ## 4 Technical Design
 ### 4.1 Class Diagram
 ![](https://i.ibb.co/5hY6h36/as-drawio-1.png)
+[Gambar Fullscreen](https://camo.githubusercontent.com/6409f6bcbe2fb93acc4b040a95a88c324497fb45dc4bcbbf41763c3f397fa389/68747470733a2f2f692e6962622e636f2f356859366833362f61732d64726177696f2d312e706e67)
 
 ### 4.2 Activity Diagram
 ![](https://i.ibb.co/vh93hcw/Screenshot-4.png)
