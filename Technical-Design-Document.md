@@ -130,7 +130,7 @@ Implementasi yang dipilih adalah penyimpanan secara cloud dengan firebase. Penyi
 |Item        | Vakue | Note|
 | ------------- |:-------------:| -----:|
 | Google Firebase Account |ziber.naufal@gmail.com |Owner |
-||mentordga@gmail.com |-Editor|
+||mentordga@gmail.com |Editor|
 | Project ID    |incremental-game-agate |- |
 | Package name     |com.agate.incrermentalgame |- |
 
