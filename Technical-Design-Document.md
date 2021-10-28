@@ -2,7 +2,7 @@ Content Version History
 
 | Time           | Version           | Author            | Changes/Improvement |
 | ------------- |:-------------:| -----:| -----:|
-| 12 September 2021 |1.1                | Naufal Jundi Abyan| First Build Project Build  |
+| 12 September 2021 |1.1                | Naufal Jundi Abyan| First Project Build  |
 | 2 Oktober 2021 |1.2                | Naufal Jundi Abyan| Add Local Save      |
 | 3 Oktober 2021 |1.3                | Naufal Jundi Abyan| Add Cloud Save      |
 
