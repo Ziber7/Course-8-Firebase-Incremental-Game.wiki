@@ -2,7 +2,9 @@ Content Version History
 
 | Time           | Version           | Author            | Changes/Improvement |
 | ------------- |:-------------:| -----:| -----:|
-| 3 Oktober 2021 |1.0                | Naufal Jundi Abyan|-                    |
+| 12 September 2021 |1.1                | Naufal Jundi Abyan| First Build Project Build  |
+| 2 Oktober 2021 |1.2                | Naufal Jundi Abyan| Add Local Save      |
+| 3 Oktober 2021 |1.3                | Naufal Jundi Abyan| Add Cloud Save      |
 
 ## 1 Introduction
 Incremental Game adalah game yang biasa juga disebut clicker game. Pada game ini player diharuskan untuk memainkan game dengan cara sederhana yaitu dengan tap pada coin yang tersedia untuk mengumpulkan score sebanyak-banyaknya. Game ini sudah mengimplementasikan firebase, jadi progress dari player akan tersimpan.
