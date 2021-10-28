@@ -111,25 +111,8 @@ Implementasi yang dipilih adalah penyimpanan secara cloud dengan firebase. Penyi
 ![](https://i.ibb.co/vh93hcw/Screenshot-4.png)
 
 ## 5 Administrative Data
-### 5.1 Server
-|Item        | Vakue | Note|
-| ------------- |:-------------:| -----:|
-| Host IP|- |- |
-| Domain Name     |- |- |
-| Username     |- |- |
-| Password     |- |- |
 
-### 5.2 Database
-|Item        | Vakue | Note|
-| ------------- |:-------------:| -----:|
-| Host IP|- |- |
-| Domain Name     |- |- |
-| Server Username     |- |- |
-| Server Password |- |- |
-| Database Username     |- |- |
-| Database Password |- |- |
-
-### 5.3 Other
+### 5.1 Other
 |Item        | Vakue | Note|
 | ------------- |:-------------:| -----:|
 | Google Firebase Account |ziber.naufal@gmail.com |Owner |
